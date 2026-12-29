@@ -1,21 +1,21 @@
 // Shared by concepts A, B and C: products, language, the order and the WhatsApp message.
 // Products live in products.csv, which opens in Excel.
 const WHATSAPP='';   // full number with country code, digits only
-const CATS={bakery:['From our bakery','من مخبزنا'],coffee:['Coffee','القهوة'],milk:['Milk','الحليب'],syrup:['Syrups','السيرب'],cups:['Cups and packaging','الأكواب والتغليف'],tea:['Tea and chocolate','الشاي والشوكولاتة'],clean:['Cleaning and tools','التنظيف والأدوات']};
+const CATS={bakery:['From our bakery','من مخبزنا'],coffee:['Coffee','القهوة'],milk:['Milk','الحليب'],syrup:['Syrups','السيرب'],cups:['Cups and packaging','الأكواب والتغليف'],table:['Water, sugar and tissues','المياه والسكر والمناديل'],tea:['Tea and chocolate','الشاي والشوكولاتة'],clean:['Cleaning and tools','التنظيف والأدوات']};
 const $=i=>document.getElementById(i),all=s=>document.querySelectorAll(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const mem=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
 const digits=s=>s.replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632);
 const norm=s=>digits(s.toLowerCase()).replace(/[\u064b-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
 let P=[],L=mem('almada-lang2')==='en'?'en':'ar';
-const TEXT={en:{name:'Café name (optional)',area:'Your area (optional)',sample:'I’d like to try samples first',wa:'Get prices on WhatsApp',easy:'No account needed. Your message is already written, you just press send.',
-hi:'Hello, I’d like a price for these:',hello:'Hello, I’d like to ask about prices for café supplies.',who:'Café',where:'Area',look:'Also looking for',try:'I’d like to try samples first.',
+const TEXT={en:{name:'Business name (optional)',area:'Your area (optional)',sample:'I’d like to try samples first',wa:'Get prices on WhatsApp',easy:'No account needed. Your message is already written, you just press send.',
+hi:'Hello, I’d like a price for these:',hello:'Hello, I’d like to ask about your bulk prices.',who:'Business',where:'Area',look:'Also looking for',try:'I’d like to try samples first.',
 inv:'Buying from someone else?',invsub:'Send us a photo of your last invoice and we’ll price the same items.',invbtn:'Send an invoice photo',invmsg:'Hello, this is my last invoice from another supplier. Can you price the same items for me?\n[attach the photo here]',
 voicemsg:'Hello, I’m sending my order as a voice note.',again:'Repeat my last order',
 seen:'This is the message Al Mada receives',nosend:'Preview only, nothing is sent. Once Al Mada’s number is added, this button opens WhatsApp with the message ready.',copy:'Copy the message',copied:'Copied',sel:'Selected, now copy it',close:'Close',
 n:n=>`${n} item${n===1?'':'s'}`,cr:'Commercial registration, phone and address will go here.',less:'One less',plus:'One more',qty:'Quantity',fail:'The stock list didn’t load. Please refresh the page.'},
-ar:{name:'اسم المقهى (اختياري)',area:'المنطقة (اختياري)',sample:'أريد تجربة عينات أولًا',wa:'اطلب السعر على واتساب',easy:'بدون حساب. رسالتك مكتوبة وجاهزة، وما عليك إلا الإرسال.',
-hi:'السلام عليكم، أريد سعر هذه الطلبية:',hello:'السلام عليكم، أريد الاستفسار عن أسعار مستلزمات المقاهي.',who:'المقهى',where:'المنطقة',look:'وأبحث أيضًا عن',try:'أريد تجربة عينات أولًا.',
+ar:{name:'اسم النشاط (اختياري)',area:'المنطقة (اختياري)',sample:'أريد تجربة عينات أولًا',wa:'اطلب السعر على واتساب',easy:'بدون حساب. رسالتك مكتوبة وجاهزة، وما عليك إلا الإرسال.',
+hi:'السلام عليكم، أريد سعر هذه الطلبية:',hello:'السلام عليكم، أريد الاستفسار عن أسعار الجملة عندكم.',who:'النشاط',where:'المنطقة',look:'وأبحث أيضًا عن',try:'أريد تجربة عينات أولًا.',
 inv:'تشتري من مورد آخر؟',invsub:'صوّر آخر فاتورة وأرسلها لنا، ونسعّر لك الأصناف نفسها.',invbtn:'أرسل صورة الفاتورة',invmsg:'السلام عليكم، هذه آخر فاتورة لي من مورد آخر. كم سعر الأصناف نفسها عندكم؟\n[أرفق الصورة هنا]',
 voicemsg:'السلام عليكم، سأرسل لكم طلبي في رسالة صوتية.',again:'كرّر طلبي السابق',
 seen:'هذه الرسالة التي تصل إلى المدى',nosend:'نسخة تجريبية، لا يُرسل شيء الآن. بعد إضافة رقم المدى، يفتح هذا الزر واتساب والرسالة جاهزة.',copy:'انسخ الرسالة',copied:'تم النسخ',sel:'تم التحديد، انسخها الآن',close:'إغلاق',
@@ -44,4 +44,4 @@ const useOrder=o=>{order=o;$('form').innerHTML=FORM;$('form').onsubmit=e=>{e.pre
 document.addEventListener('click',e=>{const b=e.target.closest('[data-send]');if(b)send(b.dataset.send);if(e.target.closest('[data-again]'))order.fill(last()||{})});
 $('shut').onclick=()=>$('prev').close();$('prev').onclick=e=>{if(e.target===$('prev'))$('prev').close()};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('copy').textContent=T('copied')}catch{getSelection().selectAllChildren($('msg'));$('copy').textContent=T('sel')}};
-const load=()=>fetch('products.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{P=csv(t).map((p,i)=>({...p,i,dr:(p.drinks||'').split(';').filter(Boolean),s:norm([p.name_en,p.name_ar,...(CATS[p.category]||[]).slice(0,2)].join(' '))}))});
+const load=()=>fetch('products.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{P=csv(t).map((p,i)=>({...p,i,dr:(p['for']||'').split(';').filter(Boolean),s:norm([p.name_en,p.name_ar,...(CATS[p.category]||[]).slice(0,2)].join(' '))}))});

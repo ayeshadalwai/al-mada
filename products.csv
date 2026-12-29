@@ -1,33 +1,40 @@
-category,name_en,name_ar,pack_en,pack_ar,basic,image,drinks
-coffee,Espresso blend beans,حبوب إسبريسو مشكّلة,Case of 6 × 1 kg,كرتون 6 × 1 كجم,yes,,coffee;white;iced
+category,name_en,name_ar,pack_en,pack_ar,basic,image,for
+coffee,Espresso blend beans,حبوب إسبريسو مشكّلة,Case of 6 × 1 kg,كرتون 6 × 1 كجم,,,hotel;cafe
 coffee,Single-origin beans,حبوب قهوة أحادية المصدر,Case of 6 × 1 kg,كرتون 6 × 1 كجم,,,
 coffee,Decaf beans,حبوب قهوة منزوعة الكافيين,Case of 6 × 1 kg,كرتون 6 × 1 كجم,,,
-coffee,Ground filter coffee,قهوة مطحونة للتقطير,Case of 12 × 500 g,كرتون 12 × 500 جم,,,
-coffee,Omani coffee with cardamom,قهوة عمانية بالهيل,Case of 12 × 500 g,كرتون 12 × 500 جم,,,
-milk,Full-fat UHT milk,حليب كامل الدسم طويل الأجل,Case of 12 × 1 L,كرتون 12 × 1 لتر,yes,,white;iced;karak;choc
+coffee,Ground filter coffee,قهوة مطحونة للتقطير,Case of 12 × 500 g,كرتون 12 × 500 جم,,,office;hotel
+coffee,Omani coffee with cardamom,قهوة عمانية بالهيل,Case of 12 × 500 g,كرتون 12 × 500 جم,,,hotel;office;events
+milk,Full-fat UHT milk,حليب كامل الدسم طويل الأجل,Case of 12 × 1 L,كرتون 12 × 1 لتر,yes,,restaurant;hotel;office;cafe
 milk,Low-fat UHT milk,حليب قليل الدسم طويل الأجل,Case of 12 × 1 L,كرتون 12 × 1 لتر,,,
-milk,Barista oat milk,حليب الشوفان للباريستا,Case of 6 × 1 L,كرتون 6 × 1 لتر,,,matcha
+milk,Barista oat milk,حليب الشوفان للباريستا,Case of 6 × 1 L,كرتون 6 × 1 لتر,,,cafe
 milk,Barista almond milk,حليب اللوز للباريستا,Case of 6 × 1 L,كرتون 6 × 1 لتر,,,
-milk,Whipping cream,كريمة خفق,Case of 12 × 1 L,كرتون 12 × 1 لتر,,,choc
-syrup,Vanilla syrup,سيرب فانيلا,Case of 6 × 1 L,كرتون 6 × 1 لتر,yes,,white;matcha
-syrup,Caramel syrup,سيرب كراميل,Case of 6 × 1 L,كرتون 6 × 1 لتر,yes,,iced
+milk,Whipping cream,كريمة خفق,Case of 12 × 1 L,كرتون 12 × 1 لتر,,,restaurant
+syrup,Vanilla syrup,سيرب فانيلا,Case of 6 × 1 L,كرتون 6 × 1 لتر,,,cafe
+syrup,Caramel syrup,سيرب كراميل,Case of 6 × 1 L,كرتون 6 × 1 لتر,,,cafe
 syrup,Hazelnut syrup,سيرب بندق,Case of 6 × 1 L,كرتون 6 × 1 لتر,,,
 syrup,Rose syrup,سيرب ورد,Case of 6 × 1 L,كرتون 6 × 1 لتر,,,
 syrup,Chocolate sauce,صوص الشوكولاتة,Case of 4 × 1.9 L,كرتون 4 × 1.9 لتر,,,
-cups,"Hot cups, 8 oz",أكواب مشروبات ساخنة 8 أونصة,"Case of 1,000","كرتون 1,000 حبة",yes,,coffee;white;karak
-cups,"Hot cups, 12 oz",أكواب مشروبات ساخنة 12 أونصة,"Case of 1,000","كرتون 1,000 حبة",,,matcha;choc
-cups,"Cold cups, 16 oz",أكواب مشروبات باردة 16 أونصة,"Case of 1,000","كرتون 1,000 حبة",yes,,iced
-cups,Hot cup lids,أغطية أكواب ساخنة,"Case of 1,000","كرتون 1,000 حبة",yes,,coffee;white;karak;matcha;choc
-cups,Cold cup lids,أغطية أكواب باردة,"Case of 1,000","كرتون 1,000 حبة",,,iced
-cups,Paper takeaway bags,أكياس ورقية للطلبات,Case of 250,كرتون 250 حبة,,,
-tea,Karak tea mix,خليط شاي كرك,Case of 10 × 1 kg,كرتون 10 × 1 كجم,,,karak
-tea,Black tea bags,أكياس شاي أسود,"Case of 1,000","كرتون 1,000 حبة",,,
-tea,Matcha powder,مسحوق الماتشا,Bag of 1 kg,كيس 1 كجم,,,matcha
-tea,Hot chocolate powder,مسحوق الشوكولاتة الساخنة,Case of 6 × 1 kg,كرتون 6 × 1 كجم,,,choc
-clean,Espresso machine cleaner,منظف آلة الإسبريسو,Case of 12 × 900 g,كرتون 12 × 900 جم,,,coffee
-clean,Surface sanitiser,معقّم الأسطح,Case of 6 × 750 ml,كرتون 6 × 750 مل,,,
-clean,"Milk pitcher, 600 ml",إبريق حليب 600 مل,Each,بالحبة,,,white
-bakery,Butter croissants,كرواسون بالزبدة,Box of 24,علبة 24 حبة,,,croissant
-bakery,Cinnamon rolls,لفائف القرفة,Box of 12,علبة 12 حبة,,,roll
-bakery,Oatmeal cookies,كوكيز الشوفان,Box of 48,علبة 48 حبة,,,cookie
+cups,"Hot cups, 8 oz",أكواب مشروبات ساخنة 8 أونصة,"Case of 1,000","كرتون 1,000 حبة",yes,,office;cafe;events
+cups,"Hot cups, 12 oz",أكواب مشروبات ساخنة 12 أونصة,"Case of 1,000","كرتون 1,000 حبة",,,
+cups,"Cold cups, 16 oz",أكواب مشروبات باردة 16 أونصة,"Case of 1,000","كرتون 1,000 حبة",,,restaurant;cafe;events
+cups,Hot cup lids,أغطية أكواب ساخنة,"Case of 1,000","كرتون 1,000 حبة",,,cafe
+cups,Cold cup lids,أغطية أكواب باردة,"Case of 1,000","كرتون 1,000 حبة",,,cafe
+cups,Paper takeaway bags,أكياس ورقية للطلبات,Case of 250,كرتون 250 حبة,,,restaurant;shop;cafe
+tea,Karak tea mix,خليط شاي كرك,Case of 10 × 1 kg,كرتون 10 × 1 كجم,,,restaurant;office;events
+tea,Black tea bags,أكياس شاي أسود,"Case of 1,000","كرتون 1,000 حبة",yes,,restaurant;hotel;office
+tea,Matcha powder,مسحوق الماتشا,Bag of 1 kg,كيس 1 كجم,,,
+tea,Hot chocolate powder,مسحوق الشوكولاتة الساخنة,Case of 6 × 1 kg,كرتون 6 × 1 كجم,,,
+clean,Espresso machine cleaner,منظف آلة الإسبريسو,Case of 12 × 900 g,كرتون 12 × 900 جم,,,
+clean,Surface sanitiser,معقّم الأسطح,Case of 6 × 750 ml,كرتون 6 × 750 مل,yes,,restaurant;hotel;shop;office
+clean,"Milk pitcher, 600 ml",إبريق حليب 600 مل,Each,بالحبة,,,
+bakery,Butter croissants,كرواسون بالزبدة,Box of 24,علبة 24 حبة,,,
+bakery,Cinnamon rolls,لفائف القرفة,Box of 12,علبة 12 حبة,,,
+bakery,Oatmeal cookies,كوكيز الشوفان,Box of 48,علبة 48 حبة,,,
 bakery,Plaited milk bread,خبز حليب مضفور,Box of 6,علبة 6 حبات,,,
+table,Drinking water,مياه شرب,Case of 40 × 200 ml,كرتون 40 × 200 مل,yes,,hotel;shop;office;events
+table,White sugar sachets,سكر أبيض بالظرف,"Case of 1,000","كرتون 1,000 ظرف",yes,,restaurant;hotel;office;cafe
+table,Facial tissues,مناديل وجه,Case of 30 boxes,كرتون 30 علبة,yes,,restaurant;hotel;shop;office;events
+table,Paper napkins,مناديل سفرة,"Case of 2,000","كرتون 2,000 حبة",,,restaurant;cafe;events
+cups,Takeaway food boxes,علب طعام للطلبات,Case of 300,كرتون 300 حبة,,,restaurant;events
+clean,Bin bags,أكياس قمامة,Case of 200,كرتون 200 كيس,yes,,restaurant;hotel;shop;office
+clean,Disposable gloves,قفازات استخدام واحد,"Case of 1,000","كرتون 1,000 حبة",,,restaurant;shop
