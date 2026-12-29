@@ -40,14 +40,3 @@ py -m http.server 8000
 6. Open http://localhost:8000 in your browser and use the buttons at the top to switch between A, B and C.
 
 If Windows Firewall asks about Python, you can click Cancel. The site still opens on your own computer.
-
-## Good to know
-
-- Leave the Terminal or black window open while you look at the site. When you're done, press Ctrl + C there to stop it.
-- Double-clicking `index.html` opens the page, but the products won't load. Use the steps above to see them.
-- The site opens in Arabic. The English button near the top switches the language, and العربية switches it back.
-- There is no WhatsApp number yet, so the WhatsApp buttons show the message instead of sending it. To add the number, put it at the top of `core.js`, between the quotes after `WHATSAPP=`.
-- The products are in `products.csv`, which opens in Excel. Save it as CSV UTF-8 so the Arabic stays readable.
-- If you get an error that the address or port is already in use, change 8000 to 8001 in both the command and the web address.
-- After you change a file, refresh the page to see it.
-- The photos are free-to-use ones from Flickr, and the truck and box pictures are computer-made. Keep the photo credits at the bottom of the pages for as long as the photos are there.
